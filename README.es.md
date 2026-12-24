@@ -28,7 +28,7 @@ rápido, `F11` = pantalla completa, `F5` / `F8` = guardar / cargar estado (`1`-`
 
 ## Armar el paquete
 
-`powershell -File scripts\release.ps1` (hace falta el motor compilado: `cargo build --release` en `..\gba-recomp`). El
+`powershell -File scripts\release.ps1` (hacen falta Rust, el motor en `..\gba-recomp` y el `gcc` de MinGW-w64; quien juega no los necesita). El
 icono del lanzador lo dibuja `scripts\make_icon.py` (arte propio, nada del juego).
 
 ## Linux

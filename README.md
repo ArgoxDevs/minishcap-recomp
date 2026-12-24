@@ -28,7 +28,7 @@ Game controllers work too.
 
 ## Building the package
 
-`powershell -File scripts\release.ps1` (needs the engine built: `cargo build --release` in `..\gba-recomp`). The
+`powershell -File scripts\release.ps1` (needs Rust, the engine in `..\gba-recomp` and the `gcc` of MinGW-w64; players need none of them). The
 launcher icon is drawn by `scripts\make_icon.py` (original art, nothing from the game).
 
 ## Linux

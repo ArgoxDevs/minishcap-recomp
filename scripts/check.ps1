@@ -52,7 +52,7 @@ if ($Cc) {
         New-Item -ItemType Directory -Force -Path $testDir | Out-Null
         $sources = @('gba_cpu.c','gba_bus.c','gba_sys.c','gba_ppu.c','gba_apu.c','gba_state.c','gba_save.c','gba_bios.c') |
             ForEach-Object { Join-Path $runtimeDir $_ }
-        foreach ($test in @('bios_test', 'state_test')) {
+        foreach ($test in @('bios_test', 'state_test', 'save_test', 'interp_test')) {
             $source = Join-Path $runtimeDir "$test.c"
             if (-not (Test-Path -LiteralPath $source)) { Write-Host "omitido: $source no existe en este motor"; continue }
             $program = Join-Path $testDir "$test.exe"

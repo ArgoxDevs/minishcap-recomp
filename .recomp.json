@@ -1,0 +1,23 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "The Legend of Zelda: The Minish Cap",
+  "wikidata": "Q474798",
+  "system": "GBA",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "sha1": "b4bd50e4131b027c334547b4524e2dbbd4227130"
+  },
+  "project": "minishcap-recomp",
+  "status": "in-progress",
+  "targets": ["Android", "Windows", "Linux"],
+  "toolchain": "gba-recomp",
+  "approach": "Static recompilation of the user's own ROM to C, built on the player's machine",
+  "maintainers": [{ "name": "ArgoxDevs", "link": "https://github.com/ArgoxDevs" }],
+  "links": [{ "label": "gba-recomp (engine)", "url": "https://github.com/ArgoxDevs/gba-recomp" }],
+  "help": [
+    "Playing further to find missing dynamic roots",
+    "Reviewing the Spanish translation in game"
+  ],
+  "notes": "Boots and plays through the intro, the Minish Festival and the castle ceremony; not played to the end. Includes a Spanish translation. Only the Android build is published; Windows and Linux are built from source."
+}

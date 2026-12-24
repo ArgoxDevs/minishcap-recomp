@@ -1,6 +1,6 @@
 # Desarrollo
 
-Volver al [README](../README.md). Aquí está lo que necesita quien quiere compilar, probar o empaquetar el proyecto; para jugar basta con las releases (todavía no hay ninguna publicada).
+Volver al [README](../README.md). Aquí está lo que necesita quien quiere compilar, probar o empaquetar el proyecto; para jugar en Android basta con la [release](https://github.com/ArgoxDevs/minishcap-recomp/releases); los paquetes de Windows y Linux todavía no se publican y hay que construirlos (ver [Empaquetar](#empaquetar)).
 
 ## Qué contiene
 

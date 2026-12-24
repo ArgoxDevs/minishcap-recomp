@@ -7,9 +7,14 @@ lanzador y sus scripts. No contiene ninguna ROM ni nada derivado de una. [Englis
 **Estado: temprano.** El juego arranca, pasa la intro, el Festival Minish y la ceremonia del castillo, guarda en la EEPROM y tiene sonido y
 estados guardados; no se ha jugado hasta el final. Ver `plan.md`.
 
+## Descargas
+
+En la [página de releases](https://github.com/ArgoxDevs/minishcap-recomp/releases) solo está el APK de **Android**. **Todavía no hay descarga para Windows ni Linux**: por
+ahora el paquete se construye desde el código, como explican [Armar el paquete](#armar-el-paquete) (Windows) y [Linux](#linux).
+
 ## Jugar (Windows)
 
-1. Descomprime el paquete donde quieras.
+1. [Arma el paquete](#armar-el-paquete) y descomprímelo donde quieras.
 2. Haz doble clic en `gba-port.exe`, elige una vez tu `minishcap_usa.gba` y pulsa **Jugar**. La primera vez el juego se
    prepara en tu equipo (unos segundos); después arranca al instante. Solo se recuerda la ruta de la ROM.
 3. Las partidas van a `saves\`, junto al programa.
@@ -28,12 +33,22 @@ icono del lanzador lo dibuja `scripts\make_icon.py` (arte propio, nada del juego
 
 ## Linux
 
-Descarga `minishcap-recomp-<versión>-linux-x86_64.tar.gz`, descomprímelo y ejecuta:
+Todavía no hay un `.tar.gz` para descargar (ver [Descargas](#descargas)). Constrúyelo desde el código, con los tres repositorios en la misma carpeta:
 
 ```
+# Debian/Ubuntu; Rust se instala desde https://rustup.rs
+sudo apt install git build-essential pkg-config libsdl2-dev
+git clone https://github.com/ArgoxDevs/minishcap-recomp
+git clone https://github.com/ArgoxDevs/gba-recomp
+git clone https://github.com/TinyCC/tinycc && git -C tinycc checkout e23dabed
+cd minishcap-recomp
+bash scripts/release.sh 0.1.0
+cd out/release/minishcap-recomp-0.1.0-linux-x86_64
 ./gba-port /ruta/a/tu/rom.gba
 ```
 
-La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. Para enlazarlo hacen falta los ficheros de desarrollo de la libc (`build-essential` o `libc6-dev`). Todavía no hay ventana para elegir la ROM en Linux. El paquete nunca lleva la ROM.
+El script deja además esa misma carpeta empaquetada en `out/release/minishcap-recomp-0.1.0-linux-x86_64.tar.gz`.
+
+La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. Para enlazarlo hacen falta los ficheros de desarrollo de la libc (`build-essential` o `libc6-dev`). Si se abre sin terminal (por ejemplo, desde la entrada de menú que crea `install-menu.sh`), pide la ROM con un diálogo de `zenity` o `kdialog`. El paquete nunca lleva la ROM.
 
 Consulta [docs/DESARROLLO.md](docs/DESARROLLO.md) para construir desde el código, probar y empaquetar, y [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.

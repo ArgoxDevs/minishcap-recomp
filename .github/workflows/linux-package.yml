@@ -35,7 +35,7 @@ jobs:
       - name: Versión de glibc que pide el paquete
         run: |
           pkg=$(ls -d out/release/*/ | head -1)
-          for f in "$pkg"gba-port "$pkg"gba-recomp "$pkg"toolchain/tcc/tcc "$pkg"sdl2/lib/*.so*; do
+          for f in "$pkg"gba-port "$pkg"gba-recomp "$pkg"toolchain/tcc/tcc "$pkg"player/*/play "$pkg"sdl2/lib/*.so*; do
             echo "$f: $(objdump -T "$f" | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)"
           done
 

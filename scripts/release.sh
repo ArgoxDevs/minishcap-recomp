@@ -2,7 +2,8 @@
 # Arma out/release/minishcap-recomp-<version>-linux-x86_64.tar.gz: gba-port y gba-recomp del motor (../gba-recomp), su runtime en C,
 # TinyCC (compilado aquí desde ../tinycc) y las cabeceras y la biblioteca de SDL2. El usuario descomprime, ejecuta
 # `./gba-port <su ROM>` y juega; la primera vez traduce y compila el juego (~2 s) y lo guarda en ~/.cache/gba-port.
-# Para compilar necesita las partes de C de la libc (crt1.o, libc.so, libm.so: paquete libc6-dev / glibc-devel; viene con build-essential).
+# El reproductor va ya compilado y TinyCC solo compila el C de la ROM: no hacen falta paquetes de desarrollo. Si ese reproductor no
+# arranca en el equipo (una glibc más antigua), se compila todo allí y entonces sí hace falta libc6-dev / glibc-devel.
 # No lleva ROMs, partidas, estados ni C generado: si algo así acaba en la carpeta, falla y no crea el paquete.
 #
 #   scripts/release.sh [version]      variables: GBA_ENGINE_REPO (../gba-recomp), TINYCC_DIR (../tinycc, rama mob sin configurar)
@@ -52,6 +53,8 @@ cp "$engine/LICENSE" "$stage/LICENSE-engine"
 cp README.md LICENSE "$stage/"
 [ -f README.es.md ] && cp README.es.md "$stage/"
 cp -r games "$stage/games"
+# el reproductor ya compilado (gcc -O2): en el equipo de la persona TinyCC solo compila el C de su ROM, sin paquetes de desarrollo
+"$stage/gba-port" --build-player --games "$stage/games" >/dev/null || { echo "no se pudo compilar el reproductor"; exit 1; }
 # entrada de menú de aplicaciones (opcional): ./install-menu.sh la crea apuntando a esta carpeta; sin terminal, gba-port usa los diálogos
 # de zenity/kdialog para elegir la ROM la primera vez
 cat > "$stage/install-menu.sh" <<'SH'

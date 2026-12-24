@@ -41,7 +41,7 @@ git clone https://github.com/TinyCC/tinycc ../tinycc && git -C ../tinycc checkou
 GBA_PORT_CC=$HOME/tcc/bin/tcc ../gba-recomp/target/release/gba-port roms/minishcap_usa.gba --games games
 ```
 
-TinyCC enlaza con la libc del sistema (`crt1.o`, `libc.so`), de ahí `build-essential`. Con las cabeceras de `libsdl2-dev` en `/usr/include/SDL2` no hace falta `GBA_PORT_SDL2`.
+Así TinyCC compila también el runtime y enlaza con la libc del sistema (`crt1.o`, `libc.so`), de ahí `build-essential`. Para usar el reproductor precompilado, como hace el paquete (casi tres veces más rápido), ejecuta antes `../gba-recomp/target/release/gba-port --build-player --games games`; repítelo al cambiar el runtime o el C de `games/`, porque si no coincide se ignora. Con las cabeceras de `libsdl2-dev` en `/usr/include/SDL2` no hace falta `GBA_PORT_SDL2`.
 
 ## Probar
 

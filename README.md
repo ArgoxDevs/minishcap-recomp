@@ -49,6 +49,6 @@ cd out/release/minishcap-recomp-0.1.0-linux-x86_64
 
 The script also leaves the same folder packed as `out/release/minishcap-recomp-0.1.0-linux-x86_64.tar.gz`.
 
-The first run translates and compiles the game from your ROM (a couple of seconds) and caches it in `~/.cache/gba-port`; saves go to `saves/` next to `games/`. You need the C library development files to link it (`build-essential` or `libc6-dev`). Started without a terminal (for example from the menu entry that `install-menu.sh` creates), it asks for the ROM with a `zenity` or `kdialog` dialog. The ROM is never included in the package.
+The first run translates and compiles the game from your ROM (a couple of seconds) and caches it in `~/.cache/gba-port`; saves go to `saves/` next to `games/`. The package needs no compiler or development files on the machine where you play: the player is already compiled, and the TinyCC it carries only compiles the code of your ROM. Started without a terminal (for example from the menu entry that `install-menu.sh` creates), it asks for the ROM with a `zenity` or `kdialog` dialog. The ROM is never included in the package.
 
 See [docs/DESARROLLO.md](docs/DESARROLLO.md) (Spanish) for building from source, testing and packaging, and [CONTRIBUTING.md](CONTRIBUTING.md).

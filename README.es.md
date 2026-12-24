@@ -49,6 +49,6 @@ cd out/release/minishcap-recomp-0.1.0-linux-x86_64
 
 El script deja además esa misma carpeta empaquetada en `out/release/minishcap-recomp-0.1.0-linux-x86_64.tar.gz`.
 
-La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. Para enlazarlo hacen falta los ficheros de desarrollo de la libc (`build-essential` o `libc6-dev`). Si se abre sin terminal (por ejemplo, desde la entrada de menú que crea `install-menu.sh`), pide la ROM con un diálogo de `zenity` o `kdialog`. El paquete nunca lleva la ROM.
+La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. En el equipo donde se juega, el paquete no necesita compilador ni ficheros de desarrollo: el reproductor ya va compilado y el TinyCC que incluye solo compila el código de tu ROM. Si se abre sin terminal (por ejemplo, desde la entrada de menú que crea `install-menu.sh`), pide la ROM con un diálogo de `zenity` o `kdialog`. El paquete nunca lleva la ROM.
 
 Consulta [docs/DESARROLLO.md](docs/DESARROLLO.md) para construir desde el código, probar y empaquetar, y [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.

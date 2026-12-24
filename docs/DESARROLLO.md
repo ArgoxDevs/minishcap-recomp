@@ -71,7 +71,7 @@ Los hooks no se versionan: hay que instalarlo en cada clon.
 
 ## Empaquetar
 
-- **Windows:** `powershell -File scripts\release.ps1 [-Version 0.1.0]` → `out\release\minishcap-recomp-<v>-win64.zip` y `SHA256SUMS`. Compila el motor con el icono del juego y mete `gba-port.exe`, `gba-recomp.exe`, el runtime, SDL2, TinyCC y `games\`.
+- **Windows:** `powershell -File scripts\release.ps1 [-Version 0.1.0]` → `out\release\minishcap-recomp-<v>-win64.zip` y `SHA256SUMS`. Compila el motor con el icono del juego y mete `gba-port.exe`, `gba-recomp.exe`, el reproductor ya compilado (`player\minishcap_usa\play.exe`), el runtime, SDL2, TinyCC y `games\`. Para el reproductor hace falta el `gcc` de [MinGW-w64](https://www.mingw-w64.org/) en el PATH (o su ruta en la variable `CC`); quien juega no lo necesita.
 - **Linux:** `scripts/release.sh [0.1.0]` → `out/release/minishcap-recomp-<v>-linux-x86_64.tar.gz`. Para que abra en más distribuciones, constrúyelo en Ubuntu 22.04: lo hace el workflow `linux-package.yml` (`gh workflow run linux-package.yml -f version=0.1.0`), que deja el paquete como artefacto de la ejecución.
 - **Android:** la app vive en el motor (`../gba-recomp/android/`, ver su README); usa el perfil de este repositorio (`gbaPort.profile`).
 

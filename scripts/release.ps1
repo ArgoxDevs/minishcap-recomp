@@ -5,7 +5,7 @@
 #
 #   powershell -File scripts\release.ps1 [-Engine ..\gba-recomp] [-Sdl2 <carpeta con include\ y lib\x64>] [-Tcc <carpeta de TinyCC>] [-Version 0.1.0]
 #
-# Compila el motor (cargo build --release en -Engine; hace falta Rust) con el icono del juego. Sin -Sdl2 / -Tcc busca sdl2\ y toolchain\tcc\ en un
+# Compila el motor (cargo build --release en -Engine; hace falta Rust) con el icono del juego, y el reproductor con el gcc de MinGW-w64 (o $env:CC). Sin -Sdl2 / -Tcc busca sdl2\ y toolchain\tcc\ en un
 # repositorio hermano (alttp-recomp), que son los mismos que usa el motor de SNES.
 param(
     [string]$Engine = "",
@@ -71,6 +71,10 @@ Copy-Item games $stage -Recurse
 $remote = (git remote get-url origin 2>$null)
 if ($remote -notmatch 'github\.com[:/]([^/]+/[^/]+?)(\.git)?$') { throw "no se el repositorio de GitHub (git remote origin: '$remote')" }
 Set-Content -Path "$stage\update.info" -Value "repo=$($Matches[1])`nversion=$Version" -Encoding ASCII
+# el reproductor ya compilado (gcc -O2): en el equipo de la persona TinyCC solo compila el C de su ROM, y el juego va mas rapido.
+# Out-Host: gba-port.exe es un programa de ventana y sin la tuberia PowerShell no lo esperaria
+& "$stage\gba-port.exe" --build-player --games "$stage\games" | Out-Host
+if ($LASTEXITCODE -ne 0 -or -not (Test-Path "$stage\player\minishcap_usa\play.exe")) { throw "no se pudo compilar el reproductor (hace falta el gcc de MinGW-w64 en el PATH, o su ruta en la variable CC)" }
 # del motor solo va lo que se ejecuta o se compila: fuera las pruebas y utilidades del runtime
 Get-ChildItem "$stage\runtime" -File | Where-Object { $_.Name -in "bios_test.c", "gba_test.c", "run_headless.c" } | Remove-Item
 

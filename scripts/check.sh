@@ -44,7 +44,7 @@ if command -v gcc >/dev/null 2>&1; then
     for f in gba_cpu gba_bus gba_sys gba_ppu gba_apu gba_state gba_save gba_bios; do
         runtime_sources+=("$engine/runtime/$f.c")
     done
-    for test in bios_test state_test; do
+    for test in bios_test state_test save_test interp_test; do
         if [ ! -f "$engine/runtime/$test.c" ]; then echo "omitido: $test.c no existe en este motor"; continue; fi
         gcc -I"$engine/runtime" -o "out/runtime-check/$test" "$engine/runtime/$test.c" "${runtime_sources[@]}" -lm || fail "$test: compilación"
         (cd out/runtime-check && "./$test") || fail "$test"

@@ -56,6 +56,8 @@ scripts/check.sh [--no-build]                      # Linux
 4. Pruebas C del runtime: BIOS y estados truncados, sin ROM. Windows busca TinyCC/GCC (`-Cc` permite elegirlo); Linux usa GCC. Se omiten si no hay compilador. Los archivos de prueba quedan en `out/runtime-check/`.
 5. Construcción real desde `roms/minishcap_usa.gba` en una caché nueva (se omite sin ROM).
 
+En Linux, `scripts/sweep.sh [normal|historia|muerte] [fotogramas] [semilla] [area:sala]...` entra en todas las salas por varias de sus puertas (1130 destinos, alrededor de un minuto con 11 procesos), juega al azar y falla si algo se cierra, se cuelga, se atasca o se ejecuta sin traducir; deja las raíces que falten en `out/sweep/<modo>-<semilla>/raices.txt`. Con `historia` el progreso es inventado y alguna combinación imposible cuelga también la consola (vista: 15:00 y 25:05, comprobado en mGBA).
+
 Para jugar a mano y hallar raíces dinámicas o fallos de la PPU, el motor trae `tools/build_play.sh` y `tools/complete.sh`; añade las direcciones nuevas a `games/dynamic_roots.txt`.
 
 ### Hook de `pre-push`

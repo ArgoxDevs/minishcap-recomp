@@ -6,6 +6,16 @@ Estado (2026-11-10): enfoque decidido: motor propio y estático (`..\gba-recomp`
 
 El plan completo del motor (analizador, generación de C, runtime, herramientas y riesgos) está en `..\gba-recomp\plan.md`; aquí va lo específico del juego.
 
+## Que se pueda jugar entero (2026-12-24)
+
+Barrido automático de todas las salas (`scripts/sweep.sh`; uso y límites en `docs/DESARROLLO.md`): 1130 destinos en unas 600 salas.
+
+- [x] Sin cierres, cuelgues ni atascos en ningún destino, con el jugador sano y muriendo. Con progreso inventado caen dos salas, 15:00 y 25:05, que con esa misma partida cuelgan también mGBA.
+- [x] Raíces dinámicas: de 93 a 1108.
+- [x] Corregido en el motor (ver su hoja de ruta): tres congelaciones del prólogo (4, 2 y 2 s), el cierre en el exterior del castillo final (89:03) y el dibujo del barril giratorio (48:20).
+- [x] Imagen comparada con mGBA en los 1130 destinos.
+- [ ] **No probado**: la historia seguida de principio a fin (jefes hasta vencerlos, cinemáticas, créditos), los puzles, el sonido de cada zona y Windows real. El barrido entra y juega al azar; no completa nada.
+
 ## Siguiente (histórico: 2026-11-10)
 
 1. ~~Decidir el enfoque~~ hecho: propio y estático.

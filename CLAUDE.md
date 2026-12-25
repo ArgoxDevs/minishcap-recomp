@@ -6,7 +6,7 @@
 
 - Revisado hasta la ceremonia del castillo y la cinemática de Vaati (Link despierta en el castillo); antes, el Festival Minish y la entrega del escudo; comprobados guardado, recarga de la EEPROM, opciones Sí/No y rebobinado. No se ha jugado hasta el final.
 - Traducción: 2705 mensajes en español de 3699 entradas del banco. Las restantes incluyen entradas vacías, nombres propios, depuración y habla Minish; no equivalen a diálogos pendientes.
-- Perfil operativo, con 93 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
+- Perfil operativo, con 1108 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
 - Estado detallado y pendientes: `plan.md`. Criterios de traducción y cobertura visual: `docs/traduccion.md`. Construcción, pruebas y paquetes: `docs/DESARROLLO.md`. Formato del texto: `docs/texto.md`.
 - Estos dos archivos, `CLAUDE.md` y `AGENTS.md`, deben mantenerse idénticos. Al modificar las instrucciones, actualizar ambos.
 
@@ -19,6 +19,7 @@
 - `games/minishcap_usa/gfx.c`: rótulos gráficos en español, dibujados con una fuente propia y comprobación de OAM/CRC. Quedan otros gráficos internos por traducir, como ITEMS, QUEST STATUS, SAVE y SLEEP.
 - `games/minishcap_usa/options.c`: texto rápido y transiciones rápidas, en la categoría Extras del menú F1. Se compila con `-DRT_GAME -DRT_GAME_OPTS`.
 - `scripts/check.ps1` y `scripts/check.sh`: escaneo, pruebas del motor, pruebas C de BIOS/estados si hay compilador y construcción real si hay ROM.
+- `scripts/sweep.sh` (Linux): entra en todas las salas y juega al azar; falla si hay cierres, cuelgues o rutinas sin traducir (`sweep.c`, `sweep_targets.py`).
 - `scripts/check_text.ps1`: códigos de control, longitud de líneas y número de líneas de la introducción; devuelve código 1 ante avisos. Requiere el volcado local del inglés.
 - `scripts/review_translation.ps1`: revisión visual con entradas por fotograma y capturas de la PPU, sin depender del teclado físico.
 - `scripts/release.ps1` y `scripts/release.sh`: paquetes de Windows y Linux. `scripts/make_icon.py`: icono y emblema propios.

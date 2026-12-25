@@ -44,11 +44,15 @@ git clone https://github.com/TinyCC/tinycc && git -C tinycc checkout e23dabed
 cd minishcap-recomp
 bash scripts/release.sh 0.1.0
 cd out/release/minishcap-recomp-0.1.0-linux-x86_64
-./gba-port /path/to/your/rom.gba
+./gba-port
 ```
 
 The script also leaves the same folder packed as `out/release/minishcap-recomp-0.1.0-linux-x86_64.tar.gz`.
 
-The first run translates and compiles the game from your ROM (a couple of seconds) and caches it in `~/.cache/gba-port`; saves go to `saves/` next to `games/`. The package needs no compiler or development files on the machine where you play: the player is already compiled, and the TinyCC it carries only compiles the code of your ROM. Started without a terminal (for example from the menu entry that `install-menu.sh` creates), it asks for the ROM with a `zenity` or `kdialog` dialog. The ROM is never included in the package.
+The first run translates and compiles the game from your ROM (a couple of seconds) and caches it in `~/.cache/gba-port`; saves go to `saves/` next to `games/`. The package needs no compiler or development files on the machine where you play: the player is already compiled, and the TinyCC it carries only compiles the code of your ROM. `gba-port` opens the launcher: choose your ROM once (or drop it on the window) and press **Play**; the globe switches between English and Spanish. The button that chooses the file uses `zenity` or `kdialog`. Later, from a terminal, `./gba-port` plays the last ROM straight away and `./gba-port --launcher` opens the window; `install-menu.sh` adds an entry to the applications menu.
+
+<p align="center"><img src="docs/img/launcher.png" alt="The launcher" width="60%"></p>
+
+The ROM is never included in the package.
 
 See [docs/DESARROLLO.md](docs/DESARROLLO.md) (Spanish) for building from source, testing and packaging, and [CONTRIBUTING.md](CONTRIBUTING.md).

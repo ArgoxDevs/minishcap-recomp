@@ -258,22 +258,25 @@ static void status_button(int tileA, int tileB, unsigned crc_en, const char *tex
     for (int y = 3; y <= 16; y++) for (int x = 2; x <= 45; x++) pair_set(tileA, 32, tileB, 16, x, y, cv[y * 48 + x]);
 }
 
-/* Cabecera "QUEST STATUS": se borra la zona del texto con el color de la columna 8 de cada fila y se escribe con relleno 9 y contorno 6. */
-static void status_title(unsigned crc_en, const char *text) {
+/* Cabecera "QUEST STATUS" y parecidas: se borra la zona del texto (columnas l..r) con el color de la columna bg de cada fila y se
+   escribe con relleno 9 y contorno 6. */
+static void wide_title(unsigned crc_en, const char *text, int l, int r, int bg) {
     if (!obj_seen(64, 1, 3) || crc32_of(rt_vram + 0x10000 + 64 * 32, 32 * 32) != crc_en) return;
     static unsigned char cv[32 * PW], ink[32 * PW];
     memset(ink, 0, sizeof ink);
-    int n = (int)strlen(text), x0 = 12 + (90 - ((n - 1) * 9 + 7)) / 2;
+    int n = (int)strlen(text), x0 = l + (r + 1 - l - ((n - 1) * 9 + 7)) / 2;
     paint5(ink, PW, 32, x0, 6, text, 9, 2, 14, 1);
     for (int y = 0; y < 32; y++) for (int x = 0; x < PW; x++) cv[y * PW + x] = (unsigned char)pair_get(64, 64, 96, 64, x, y);
-    for (int y = 5; y <= 21; y++) for (int x = 12; x <= 101; x++) cv[y * PW + x] = cv[y * PW + 8];
-    for (int y = 5; y <= 21; y++) for (int x = 12; x <= 101; x++) {
+    for (int y = 5; y <= 21; y++) for (int x = l; x <= r; x++) cv[y * PW + x] = cv[y * PW + bg];
+    for (int y = 5; y <= 21; y++) for (int x = l; x <= r; x++) {
         if (ink[y * PW + x]) { cv[y * PW + x] = 9; continue; }
         for (int dy = -1; dy <= 1; dy++) for (int dx = -1; dx <= 1; dx++)
             if (ink[(y + dy) * PW + x + dx]) cv[y * PW + x] = 6;
     }
     for (int y = 0; y < 32; y++) for (int x = 0; x < PW; x++) pair_set(64, 64, 96, 64, x, y, cv[y * PW + x]);
 }
+
+static void status_title(unsigned crc_en, const char *text) { wide_title(crc_en, text, 12, 101, 8); }
 
 /* Cabecera "MAP": la pestaña mide 32 píxeles; se ensancha 10 (el borde derecho, columnas 28-31, se corre) y se escribe "MAPA". */
 static void map_title(unsigned crc_en) {
@@ -387,6 +390,7 @@ void gfx_frame(void) {
     game_over();
     status_title(0xBC9F626Du, "ESTADO");
     status_title(0x689BC7FBu, "OBJETOS");
+    wide_title(0x43C6A324u, "FUSION", 0, 119, 120);
     status_button(736, 752, 0x97542EE3u, "REPOSO", 6, 0);
     status_button(704, 720, 0x97BF24E2u, "GUARDAR", 6, 0);
 }

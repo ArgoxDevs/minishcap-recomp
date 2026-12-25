@@ -48,7 +48,7 @@ VOLVER, ELIGE DESTINO, CONFIRMAR BORRADO y HABLAR. La pantalla de objetos y la d
 (cabeceras de dos sprites de 64x32, tiles 64 y 96 de objetos), REPOSO y GUARDAR (botones de 32x32 + 16x32); se comprueban por OAM
 y CRC de las teselas en inglés y el marco se conserva. La pantalla de fin de partida muestra FIN DEL JUEGO en lugar de GAME OVER (seis sprites propios; se ocultan dos en la OAM). Desde el 2026-12-24 están también las 14 acciones del botón R (CANCELAR, SOLTAR, LANZAR, LEER, MIRAR, ABRIR,
 HABLAR, AGARRAR, ALZAR, CRECER, ENCOGER, RODAR, ELEGIR y VOLVER; pegadas a la derecha como las originales) y la cabecera MAPA, cuya pestaña
-se ensancha 10 píxeles. Vistas en pantalla: ABRIR, ALZAR, LANZAR, AGARRAR, ELEGIR, VOLVER y MAPA; las demás solo se identificaron en la ROM. Pendientes: otros gráficos aún sin revisar; ABC/abc se mantienen como indicadores de mayúsculas/minúsculas, y el logotipo se deja.
+se ensancha 10 píxeles. También la cabecera FUSIÓN de las Piedras Kinstone (escrita «FUSION», con el alfabeto de cabeceras). Vistas en pantalla: todas menos SOLTAR y LEER, que solo se identificaron en la ROM. Pendientes: otros gráficos aún sin revisar; ABC/abc se mantienen como indicadores de mayúsculas/minúsculas, y el logotipo se deja.
 
 ## Revisión del 2026-11-17
 
@@ -175,3 +175,12 @@ petrificación de Zelda y el despertar de Link en una habitación del castillo. 
 términos propios salen resaltados. El runtime pidió `0807EBA9`, `08095421`, `08095459`, `08094B81`, `08094B6D`,
 `08064645` y `0807F0D9`; se añadieron y se repitieron los tramos hasta que no hubo más interrupciones (93 raíces).
 Pasan `check.ps1` y `check_text.ps1` (2705 mensajes, 0 avisos). Estados locales: `ceremonia` a `ceremonia3`.
+
+### Monte Crenel y Cueva de las Llamas (2026-12-24)
+
+Recorrido con el piloto automático hasta recibir la Espada Blanca. Corregidos 37 mensajes cuyas opciones de respuesta
+habían quedado partidas entre dos líneas (grupos 5, 7, 29, 31, 41, 49, 51, 60, 66 y 70): el cursor no coincidía con
+las opciones. Solo 5:128 se ha comprobado en pantalla; en los demás se verificó que conservan los códigos de control.
+
+Pendiente, solo estético: el ajuste automático de líneas dejó palabras sueltas al final o al principio de una línea
+(«¡Pero / no / tanto como para que no terminara tu / espada!»). Se leen bien y caben en el cuadro, pero conviene repartirlas mejor.

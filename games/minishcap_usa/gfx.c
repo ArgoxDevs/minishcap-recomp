@@ -180,7 +180,8 @@ static void menu_label(int tile, int width, unsigned crc_en, const char *text, i
                            y == 2 || x == 2 ? 14 : 10;
         }
     }
-    int n = (int)strlen(text), x0 = (width - (n * 6 - 1)) / 2, y0 = style == 2 ? 1 : 4;
+    /* Los rótulos del botón R (estilo 2) van pegados a la derecha, junto al botón, como los originales. */
+    int n = (int)strlen(text), x0 = style == 2 ? width - n * 6 : (width - (n * 6 - 1)) / 2, y0 = style == 2 ? 1 : 4;
     for (int i = 0; i < n; i++) {
         const char *g = font5(text[i]);
         if (!g) continue;
@@ -274,6 +275,24 @@ static void status_title(unsigned crc_en, const char *text) {
     for (int y = 0; y < 32; y++) for (int x = 0; x < PW; x++) pair_set(64, 64, 96, 64, x, y, cv[y * PW + x]);
 }
 
+/* Cabecera "MAP": la pestaña mide 32 píxeles; se ensancha 10 (el borde derecho, columnas 28-31, se corre) y se escribe "MAPA". */
+static void map_title(unsigned crc_en) {
+    enum { W = 32, MORE = 10, EDGE = 28 };
+    if (!obj_seen(64, 1, 3) || crc32_of(rt_vram + 0x10000 + 64 * 32, 32 * 32) != crc_en) return;
+    static unsigned char cv[32 * PW], ink[32 * PW];
+    memset(cv, 0, sizeof cv); memset(ink, 0, sizeof ink);
+    paint5(ink, PW, 32, 2, 6, "MAPA", 9, 1, 12, 1);
+    for (int y = 0; y < 32; y++) for (int x = 0; x < W + MORE; x++)
+        cv[y * PW + x] = (unsigned char)(x >= EDGE + MORE ? pair_get(64, 64, 96, 64, x - MORE, y) :
+                                         y >= 5 && y <= 19 ? 12 : pair_get(64, 64, 96, 64, 8, y));
+    for (int y = 5; y <= 19; y++) for (int x = 0; x < EDGE + MORE; x++) {
+        if (ink[y * PW + x]) { cv[y * PW + x] = 9; continue; }
+        for (int dy = -1; dy <= 1; dy++) for (int dx = -1; dx <= 1; dx++)
+            if (x + dx >= 0 && ink[(y + dy) * PW + x + dx]) cv[y * PW + x] = 6;
+    }
+    for (int y = 0; y < 32; y++) for (int x = 0; x < 64; x++) pair_set(64, 64, 96, 64, x, y, cv[y * PW + x]);
+}
+
 /* ---- Pantalla de fin de partida: "GAME OVER" son ocho sprites de 32x32 (uno por letra, teselas 512.., paleta 8). Se sustituyen por
    seis contiguos (teselas 512..607) con "FIN DEL JUEGO", y los dos últimos se ocultan. La OAM la reescribe el juego cada fotograma. ---- */
 static void game_over(void) {
@@ -352,7 +371,19 @@ void gfx_frame(void) {
     menu_label(800, 40, 0x1E34E143u, "JUGAR", 0);
     menu_label(747, 40, 0x144EAB32u, "FIN", 1);
     menu_label(779, 40, 0xB8C70533u, "VOLVER", 0);
-    menu_label(270, 48, 0x76FFA16Cu, "HABLAR", 2);
+    /* Acciones del botón R, en el orden de la ROM. */
+    static const struct { unsigned crc; const char *text; } accion[] = {
+        { 0xA545EA97u, "CANCELAR" }, { 0x4E9334D7u, "SOLTAR" }, { 0xEB0B62C2u, "LANZAR" }, { 0x373A36A0u, "LEER" },
+        { 0x279FFFE9u, "MIRAR" }, { 0x339BAF8Au, "ABRIR" }, { 0x76FFA16Cu, "HABLAR" }, { 0xD4F6FA99u, "AGARRAR" },
+        { 0x097BF42Bu, "ALZAR" }, { 0xD56EDF7Cu, "CRECER" }, { 0x453E288Bu, "ENCOGER" }, { 0xEFA0EB83u, "RODAR" },
+        { 0x9F429E30u, "ELEGIR" }, { 0xA4D37F78u, "VOLVER" },
+    };
+    for (unsigned i = 0; i < sizeof accion / sizeof *accion; i++) {
+        menu_label(270, 48, accion[i].crc, accion[i].text, 2); /* en el juego */
+        menu_label(282, 48, accion[i].crc, accion[i].text, 2); /* en el mapa */
+        menu_label(294, 48, accion[i].crc, accion[i].text, 2); /* en el mapa ampliado */
+    }
+    map_title(0x739074C9u);
     game_over();
     status_title(0xBC9F626Du, "ESTADO");
     status_title(0x689BC7FBu, "OBJETOS");

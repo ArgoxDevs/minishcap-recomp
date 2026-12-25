@@ -4,9 +4,9 @@
 
 ## Estado y referencias
 
-- Revisado hasta la ceremonia del castillo y la cinemática de Vaati (Link despierta en el castillo); antes, el Festival Minish y la entrega del escudo; comprobados guardado, recarga de la EEPROM, opciones Sí/No y rebobinado. No se ha jugado hasta el final.
+- Recorrido desde el principio hasta el Elemento Tierra: Festival Minish, castillo, Ezlo, Aldea Minish y Santuario del Bosque Profundo con su jefe vencido; comprobados guardado, recarga de la EEPROM, opciones Sí/No y rebobinado. No se ha jugado hasta el final.
 - Traducción: 2705 mensajes en español de 3699 entradas del banco. Las restantes incluyen entradas vacías, nombres propios, depuración y habla Minish; no equivalen a diálogos pendientes.
-- Perfil operativo, con 1108 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
+- Perfil operativo, con 1120 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
 - Estado detallado y pendientes: `plan.md`. Criterios de traducción y cobertura visual: `docs/traduccion.md`. Construcción, pruebas y paquetes: `docs/DESARROLLO.md`. Formato del texto: `docs/texto.md`.
 - Estos dos archivos, `CLAUDE.md` y `AGENTS.md`, deben mantenerse idénticos. Al modificar las instrucciones, actualizar ambos.
 
@@ -16,7 +16,7 @@
 - `games/minishcap_usa.toml`: identificación de la ROM, overlays, raíces, punto de estados guardados y aspecto del lanzador. Solo direcciones, nombres y tamaños.
 - `games/dynamic_roots.txt`: destinos de llamadas indirectas descubiertos ejecutando el juego. Añadir las direcciones que reporte el runtime y repetir el tramo que falló.
 - `games/minishcap_usa/text.c`: reconstruye el banco de mensajes en memoria con `lang/es.txt`. `--language dump` vuelca el inglés de la ROM del usuario a `lang/en.dump.txt`, ignorado por Git.
-- `games/minishcap_usa/gfx.c`: rótulos gráficos en español, dibujados con una fuente propia y comprobación de OAM/CRC. Quedan otros gráficos internos por traducir, como ITEMS, QUEST STATUS, SAVE y SLEEP.
+- `games/minishcap_usa/gfx.c`: rótulos gráficos en español, dibujados con una fuente propia y comprobación de OAM/CRC. Incluye las acciones del botón R y la cabecera del mapa; pueden quedar otros gráficos internos sin revisar.
 - `games/minishcap_usa/options.c`: texto rápido y transiciones rápidas, en la categoría Extras del menú F1. Se compila con `-DRT_GAME -DRT_GAME_OPTS`.
 - `scripts/check.ps1` y `scripts/check.sh`: escaneo, pruebas del motor, pruebas C de BIOS/estados si hay compilador y construcción real si hay ROM.
 - `scripts/sweep.sh` (Linux): entra en todas las salas y juega al azar; falla si hay cierres, cuelgues o rutinas sin traducir (`sweep.c`, `sweep_targets.py`).

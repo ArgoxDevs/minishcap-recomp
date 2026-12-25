@@ -11,10 +11,12 @@ El plan completo del motor (analizador, generación de C, runtime, herramientas 
 Barrido automático de todas las salas (`scripts/sweep.sh`; uso y límites en `docs/DESARROLLO.md`): 1130 destinos en unas 600 salas.
 
 - [x] Sin cierres, cuelgues ni atascos en ningún destino, con el jugador sano y muriendo. Con progreso inventado caen dos salas, 15:00 y 25:05, que con esa misma partida cuelgan también mGBA.
-- [x] Raíces dinámicas: de 93 a 1108.
+- [x] Raíces dinámicas: de 93 a 1108 (1120 tras el primer tramo de la historia).
 - [x] Corregido en el motor (ver su hoja de ruta): tres congelaciones del prólogo (4, 2 y 2 s), el cierre en el exterior del castillo final (89:03) y el dibujo del barril giratorio (48:20).
 - [x] Imagen comparada con mGBA en los 1130 destinos.
-- [ ] **No probado**: la historia seguida de principio a fin (jefes hasta vencerlos, cinemáticas, créditos), los puzles, el sonido de cada zona y Windows real. El barrido entra y juega al azar; no completa nada.
+- [x] **Historia, tramo 1 (2026-12-24)**: desde que Link despierta en el castillo hasta salir del Santuario del Bosque Profundo con el Elemento Tierra, sin cierres ni cuelgues. Jugado con un piloto automático de prueba que repone la vida cuando queda poca y repite tramos con estados guardados. Funcionan: rescate de Ezlo, encoger y crecer, Aldea Minish, Nuez Parlanchina, Gentari; en la mazmorra, antorchas, palanca y puente, barril giratorio, estatuas, pilares, vasijas sobre botones, setas elásticas, nenúfares, telarañas, llaves, portal azul, los minijefes Mulldozer y Madderpillar, el Chuchu verde, el Contenedor de Corazón y el portal de salida. Guardar desde el menú y arrancar en frío recupera la partida, a mitad de la mazmorra y tras vencerla. Sin comprobar: el sonido, la brújula y los cofres opcionales.
+- [ ] Historia, tramos siguientes: Monte Crenel y Cueva de las Llamas en adelante.
+- [ ] **No probado**: el resto de la historia (jefes hasta vencerlos, cinemáticas, créditos), los puzles, el sonido de cada zona y Windows real. El barrido entra y juega al azar; no completa nada.
 
 ## Siguiente (histórico: 2026-11-10)
 

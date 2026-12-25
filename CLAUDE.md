@@ -4,9 +4,9 @@
 
 ## Estado y referencias
 
-- Recorrido desde el principio hasta el Elemento Tierra: Festival Minish, castillo, Ezlo, Aldea Minish y Santuario del Bosque Profundo con su jefe vencido; comprobados guardado, recarga de la EEPROM, opciones Sí/No y rebobinado. No se ha jugado hasta el final.
+- Recorrido desde el principio hasta el Elemento Fuego y la Espada Blanca: Festival Minish, castillo, Ezlo, Aldea Minish, Santuario del Bosque Profundo, Monte Crenel y Cueva de las Llamas, con los dos jefes vencidos; comprobados guardado, recarga de la EEPROM, opciones Sí/No y rebobinado. No se ha jugado hasta el final.
 - Traducción: 2705 mensajes en español de 3699 entradas del banco. Las restantes incluyen entradas vacías, nombres propios, depuración y habla Minish; no equivalen a diálogos pendientes.
-- Perfil operativo, con 1120 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
+- Perfil operativo, con 1146 raíces dinámicas. El motor ya lee el perfil y recompila el juego; no es un borrador sin soporte.
 - Estado detallado y pendientes: `plan.md`. Criterios de traducción y cobertura visual: `docs/traduccion.md`. Construcción, pruebas y paquetes: `docs/DESARROLLO.md`. Formato del texto: `docs/texto.md`.
 - Estos dos archivos, `CLAUDE.md` y `AGENTS.md`, deben mantenerse idénticos. Al modificar las instrucciones, actualizar ambos.
 

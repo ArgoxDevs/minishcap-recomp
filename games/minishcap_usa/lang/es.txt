@@ -285,14 +285,14 @@
 @5:125 {04}{10}{0E}{04}{10}{0E}Entiendo. Esperaré entonces al\npróximo\naventurero que pase por aquí...
 @5:126 {04}{10}{0E}Eres muy amable. En realidad no\nnecesito\ntus rupias.\nPero debo recompensar a un\naventurero\ntan amable con parte de mi\npoder.
 @5:127 {04}{10}{0E}Que la luz ilumine tu búsqueda...
-@5:128 {04}{10}{0E}Bienvenido a la fuente del\naventurero...\n\n¿Arrojaste a la fuente la\n{02}{01}Bomba de Oro{02}{00}\no la {02}{01}Bomba de Plata{02}{00}?\n{05}{05}{81}Bomba\nde Oro    {05}{05}{81}Bomba de Plata\n{05}{05}{82}Ninguna
+@5:128 {04}{10}{0E}Bienvenido a la fuente del\naventurero...\n\n¿Arrojaste a la fuente la\n{02}{01}Bomba de Oro{02}{00}\no la {02}{01}Bomba de Plata{02}{00}?\n{05}{05}{81}Bomba de Oro    {05}{05}{81}Bomba de Plata\n{05}{05}{82}Ninguna
 @5:129 {04}{10}{0E}Mientes, ¿verdad?\n\nComo castigo por tu\nmentira, dejaré tus\nbombas a cero.
 @5:130 {04}{10}{0E}Eres sincero.\n\nDebo recompensar a un\naventurero tan\nsincero con parte de mi\npoder.
 @5:131 {04}{10}{0E}Bienvenido a la fuente del\naventurero.\n\n¿Me hablarías de lo que has\nvisto en\ntus aventuras?\n{05}{FF}Sí  {05}{FF}Ahora no
 @5:132 {04}{10}{0E}El primer elemento que encontraste fue\nel\nElemento Fuego, ¿no es así?\n{05}{05}{8A}Sí  {05}{05}{8C}No
-@5:133 {04}{10}{0E}Tu abuelo se llama Smee, ¿verdad?\n\n{05}{05}{8A}Sí \n{05}{05}{8D}No
+@5:133 {04}{10}{0E}Tu abuelo se llama Smee, ¿verdad?\n\n{05}{05}{8A}Sí  {05}{05}{8D}No
 @5:134 {04}{10}{0E}Melari, del Monte Crenel, tiene\nsiete\naprendices, ¿no es cierto?\n{05}{05}{8E}Sí  {05}{05}{8A}No
-@5:135 {04}{10}{0E}La Nuez Parlanchina da la capacidad\nde\nentender a los Minish, ¿no es así?\n{05}{05}{8A}Sí\n {05}{05}{8F}No
+@5:135 {04}{10}{0E}La Nuez Parlanchina da la capacidad\nde\nentender a los Minish, ¿no es así?\n{05}{05}{8A}Sí  {05}{05}{8F}No
 @5:136 {04}{10}{0E}La túnica del actual rey de\nHyrule,\nDaltus, es blanca, ¿no es\ncierto?\n{05}{05}{8A}Sí  {05}{05}{8B}No
 @5:137 {04}{10}{0E}Gracias. Entonces limítate a\nresponder a\nmis preguntas.\n{07}{05}{84}
 @5:138 {04}{10}{0E}Me has mentido.\n\nComo castigo por tu\nmentira, dejaré tus\nflechas a cero.
@@ -313,7 +313,7 @@
 # --- Grupo 7: avisos y lugares ---
 @7:1 ¡Por fin has fusionado todos\nlos\n{02}{01}fragmentos de fusión{02}{00}!\n¡Ve a hablar\ncon el {02}{02}abuelo Herrero{02}{00}!
 @7:2 ¡Los dos {02}{01}fragmentos de fusión {02}{00}encajan\na\nla perfección! ¡Quizá pase algo bueno!
-@7:4 {04}{13}¿Viajar a este Emblema del Viento?\n{04}{13}{05}{FF}Sí    \n {05}{FF}No{08}{FF}
+@7:4 {04}{13}¿Viajar a este Emblema del Viento?\n{04}{13}{05}{FF}Sí     {05}{FF}No{08}{FF}
 @7:11 Monte Crenel
 @7:12 Falda del Monte Crenel
 @7:13 Páramos de Castor
@@ -1419,9 +1419,9 @@
 @29:1 {03}{01}{B9}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\nHaces feliz a este gran\ngoron con esta\nvisita inesperada a mi\nlejano hogar.\nY sí, si alguna vez logras\nalguna\nhazaña importante...\nBueno,\nentonces deberías volver\na\nvisitarme...\nNo lo olvides.
 @29:2 {03}{01}{B8}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\nHaces feliz a este gran\ngoron con esta\nvisita inesperada a mi\nlejano hogar.\nDime, pequeño, ¿qué sabes\nde los\n{02}{01}escudos{02}{00}?\nBueno, entre los gorons,\nque conocemos\nbien el sabor del\nacero...\nSe consideran un manjar\nexquisito.\nAh, sí...\nSolo una vez me\ngustaría probar un\nescudo fino y\nfresco...
 @29:3 {03}{01}{B9}Gracias por el delicioso {02}{01}escudo {02}{00}que\nme\ndiste la última vez que viniste.\nAún\npienso en ese sabor... ...\n... ... ...\n... ... ... ... ... ... ...\n... ... ...\n... ... ... ... ... ... ...\n... ... ...\n... ... ... ... ... ... ...\n... ... ...\n... ... ... ... ... ... ...\n... ... ...\n... ... ... ... ... ... ...\nSuspiro...\nSolo con pensarlo me voy a\nlugares\nlejanos.\nSi alguna vez encuentras otro\nescudo\nasí, ¡déjame probarlo, por favor!
-@29:4 {03}{01}{BA}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\nHaces feliz a este gran\ngoron con esta\nvisita inesperada a mi\nlejano hogar.\n¡Oh! ¡Oh, qué es eso que\ntienes ahí!\n¿Será por casualidad un\n{02}{01}escudo{02}{00}?\nBueno, entre los gorons, que\nconocemos\nbien el sabor del acero...\nSe\nconsideran un manjar exquisito.\n¡Pequeño\ngoron! ¡Por favor, goro!\n¿Me dejas darle\nun mordisquito a\nla esquina?\nTe lo\ndevolveré en cuanto haya probado\nlo más\nmínimo.\n¿No me dejarías dar un bocado, un\nlametón,\nuna miguita?\n  {05}{1D}{06}¡Vale!    {05}{1D}{07}¡No!\n¡Qué asco!
-@29:5 {03}{01}{B7}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\n¡Oh! ¡¿Qué es\nesto?!\n¿Tienes otro {02}{01}escudo{02}{00}?\n¿Me dejas\nprobar también este?\n  {05}{1D}{06}¡Vale!    {05}{1D}{07}¡No!\n¡Qué asco!
-@29:6 {03}{01}{B8}Pero, pequeño, si me lo como, ya\nno\ntendrás escudo. ¿Te importa?\n  {05}{FF}No,\n¡no pasa nada!    {05}{1D}{07}Eh, un poquito...
+@29:4 {03}{01}{BA}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\nHaces feliz a este gran\ngoron con esta\nvisita inesperada a mi\nlejano hogar.\n¡Oh! ¡Oh, qué es eso que\ntienes ahí!\n¿Será por casualidad un\n{02}{01}escudo{02}{00}?\nBueno, entre los gorons, que\nconocemos\nbien el sabor del acero...\nSe\nconsideran un manjar exquisito.\n¡Pequeño\ngoron! ¡Por favor, goro!\n¿Me dejas darle\nun mordisquito a\nla esquina?\nTe lo\ndevolveré en cuanto haya probado\nlo más\nmínimo.\n¿No me dejarías dar un bocado, un\nlametón,\nuna miguita?\n  {05}{1D}{06}¡Vale!    {05}{1D}{07}¡No! ¡Qué asco!
+@29:5 {03}{01}{B7}Bienvenido. Goro.\nOh, qué goron tan\npequeño eres...\n¡Oh! ¡¿Qué es\nesto?!\n¿Tienes otro {02}{01}escudo{02}{00}?\n¿Me dejas\nprobar también este?\n  {05}{1D}{06}¡Vale!    {05}{1D}{07}¡No! ¡Qué asco!
+@29:6 {03}{01}{B8}Pero, pequeño, si me lo como, ya\nno\ntendrás escudo. ¿Te importa?\n  {05}{FF}¡No pasa nada!    {05}{1D}{07}Eh, un poquito...
 @29:7 {03}{01}{B7}Ya veo, goro. Entonces no probaré\ntu\ndelicioso escudo.
 @29:8 {03}{01}{BA}¡¿De verdad, goro?! ¡Gracias!\n¡GORO!\n\n¡Voy a hincarle el diente!
 @29:9 {03}{01}{B8}¡Ñam, ñam, ñam! ¡Slurp, slurp!\n¡Oh,\ndelicioso!\n¡Tiene un sabor profundo y\nrico que supera\nincluso los grandes\nelogios que he oído!
@@ -1441,10 +1441,10 @@
 @31:10 Has traído una {02}{01}piedra de fusión{02}{00},\n¿verdad?\nA ver si podemos {02}{03}fusionar {02}{00}las\nnuestras.
 @31:11 ¡Excelente! ¡Una pareja perfecta!\n¡Y\nsospecho que esto podría dar un\nobjeto!
 @31:12 Sabes, deberíamos probar a\nfusionar\npiedras algún día.
-@31:14 ¡Por fin está terminada! ¡La\n{02}{01}Bomba\nTeledirigida{02}{00}! ¡Explota cuando tú\nquieras!\nSi alguna vez necesitas {02}{01}bombas\n{02}{00}normales\nde nuevo, solo tienes que\ncambiármelas.\n¿Quieres cambiarlas por\n{02}{01}Bombas Teledirigidas{02}{00}?\n   {05}{FF}Claro   {05}{1F}{10}No,\ngracias
+@31:14 ¡Por fin está terminada! ¡La\n{02}{01}Bomba\nTeledirigida{02}{00}! ¡Explota cuando tú\nquieras!\nSi alguna vez necesitas {02}{01}bombas\n{02}{00}normales\nde nuevo, solo tienes que\ncambiármelas.\n¿Quieres cambiarlas por\n{02}{01}Bombas Teledirigidas{02}{00}?\n   {05}{FF}Claro   {05}{1F}{10}No, gracias
 @31:15 Has cambiado por {02}{01}Bombas\nTeledirigidas{02}{00}.\n\nPulsa el botón para usar\nuna bomba y\npúlsalo de nuevo para\ndetonarla.
 @31:16 Si alguna vez necesitas una\n{02}{01}Bomba\nTeledirigida{02}{00}, solo dímelo.
-@31:17 ¿Quieres volver a usar {02}{01}bombas\n{02}{00}normales?\nSolo tienes que devolverme\nlas\n{02}{01}Bombas Teledirigidas{02}{00}.\n¿Quieres\ncambiarlas por {02}{01}bombas{02}{00} normales?\n   {05}{FF}Claro \n {05}{1F}{13}Luego quizá
+@31:17 ¿Quieres volver a usar {02}{01}bombas\n{02}{00}normales?\nSolo tienes que devolverme\nlas\n{02}{01}Bombas Teledirigidas{02}{00}.\n¿Quieres\ncambiarlas por {02}{01}bombas{02}{00} normales?\n   {05}{FF}Claro   {05}{1F}{13}Luego quizá
 @31:18 ¡Has cambiado por {02}{01}bombas{02}{00} normales!\n\nSi\nalguna vez quieres volver a usar\n{02}{01}Bombas\nTeledirigidas{02}{00}, ven a verme.
 @31:19 Si alguna vez quieres volver a\nusar\n{02}{01}bombas{02}{00} normales, ven a verme.
 @31:20 Dime si quieres cambiar por\n{02}{01}Bombas\nTeledirigidas{02}{00}.\nPuedo hacer el trueque si\nte apetece.\n   {05}{FF}Claro   {05}{1F}{10}No, gracias
@@ -1610,7 +1610,7 @@
 @40:8 Me llamo Damp{E9}. Soy el {02}{02}sepulturero{02}{00}\nde\naquí. ¿En qué puedo ayudarte?\n¿Qué dices?\n¿Que te llamó aquí\nel fantasma de un\nrey?\nSerá el antiguo rey de Hyrule\nque\ndescansa aquí. Yo mismo lo he visto.
 @40:9 ¿Qué le pasa a ese cuervo? ¡Se largó\ncon\nla {02}{01}llave del cementerio{02}{00}!\n¡Corre tras él y\nrecupera esa llave!
 @40:10 ¿Así que conseguiste recuperar la\nllave?\n¡Agárrala más fuerte esta vez!\nAl\nmenos ahora podrás entrar en\nel\ncementerio...
-@41:1 Entonces, ¿qué me dices, eh?\n  {05}{FF}Claro {05}){05}No,\ngracias
+@41:1 Entonces, ¿qué me dices, eh?\n  {05}{FF}Claro {05}){05}No, gracias
 @41:2 ¡Muchas gracias!
 @41:3 ¡No tienes suficientes {02}{01}rupias{02}{00}!\n¡Vuelve\nmás tarde!
 @41:4 No puedes llevar más cosas.\nVuelve más\ntarde.
@@ -1764,7 +1764,7 @@
 # --- Grupo 49: Gorman y los inquilinos ---
 @49:1 ¿Qué? ¿Qué quieres? ¿Por qué me\nmolestas,\nchaval?\n¿Eh? Ah, me llamo Gorman. Me\nestoy\nprobando en el negocio\ninmobiliario.\nResulta que es un fastidio.\nAhora mismo,\nbusco inquilino,\n¿sabes?\nPero solo puedo alquilar a una\nmujer,\nsola en la casa.\nDemasiados\ninquilinos ensuciarían\nel sitio. Y harían\nruido.\nMe gustan las cosas limpias\ny\ntranquilas, ¿entiendes?\nY todo esto es\nun engorro.\n{07}1{02}
 @49:2 Si encuentras a alguien que pueda\nalquilar\neste sitio, ¿me avisarías?
-@49:3 ¡Oh! ¿Tienes una casa que enseñarme?\n{05}{FF}Sí\n{05}1{09}No
+@49:3 ¡Oh! ¿Tienes una casa que enseñarme?\n{05}{FF}Sí {05}1{09}No
 @49:4 ¡Oh! ¿Me has encontrado una casa de\nalquiler?\n{05}{FF}Sí {05}1\nNo
 @49:5 ¡Oh! ¿Me enseñas una casa vacía?\n{05}{FF}Sí {05}1{0B}No
 @49:6 ¿De verdad? ¡Gracias!\n¡Quiero ir a verla\nahora mismo!
@@ -1776,8 +1776,8 @@
 @49:12 Creo que construiré aquí...
 @49:13 Bonita casa, ¿eh, chaval?\n¡Es flamante,\nte lo digo yo!\nPero solo necesito otro\ninquilino,\nuna mujer sola, como antes.\n{07}1{0E}
 @49:14 Bueno, si conoces a alguna señorita\nque\nnecesite casa, ¡avísame!
-@49:15 ¡Oh! ¿Tienes una casa que enseñarme?\n{05}{FF}Sí\n{05}1{09}No
-@49:16 ¡Oh! ¿Me has encontrado una casa?\n{05}{FF}Sí\n{05}1\nNo
+@49:15 ¡Oh! ¿Tienes una casa que enseñarme?\n{05}{FF}Sí {05}1{09}No
+@49:16 ¡Oh! ¿Me has encontrado una casa?\n{05}{FF}Sí {05}1\nNo
 @49:17 ¡Oh! ¿Me enseñas una casa vacía?\n{05}{FF}Sí {05}1{0B}No
 @49:18 ¿De verdad?\n¡Oh, y es tan bonita y nueva!
 @49:19 ¡Oh, fabuloso!\n¡Y está tan limpia y\nnueva!
@@ -1785,19 +1785,19 @@
 @49:21 He reunido un buen montón de dinero\ncon\nmis propiedades de alquiler...\nQuizá\ndebería empezar a criar\nmascotas.\n¡Jajajaja!
 @49:22 Oh, hola, {06}{00}. Cómo me\ngusta esto. ¡Gracias\notra vez!\n{07}1(
 @49:23 Si alguna vez necesitas un {02}{01}amuleto{02}{00},\n¡te\ndaré otro, así que pídelo!
-@49:24 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por\nfavor {05}1{1A}No, gracias
+@49:24 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por favor {05}1{1A}No, gracias
 @49:25 ¡Muy bien! ¡Aquí tienes!\n¡Vuelve cuando\nquieras!
 @49:26 Vale... ¡Pero pídelo cuando quieras!
 @49:27 Oh, no tienes una botella vacía.\nBueno,\nvuelve cuando la tengas.
 @49:28 ¡Bienvenido, {06}{00}!\n¡Me encanta esta casa!\n{07}1)
 @49:29 Si alguna vez necesitas un {02}{01}amuleto{02}{00},\n¡te\ndaré otro, así que pídelo!
-@49:30 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por\nfavor {05}1 No, gracias
+@49:30 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por favor {05}1 No, gracias
 @49:31 ¡Muy bien! ¡Aquí está!\n¡Vuelve cuando\nquieras!
 @49:32 Vale... ¡Pero pídelo cuando quieras!
 @49:33 Oh, no tienes una botella vacía.\nBueno,\nvuelve cuando la tengas.
 @49:34 ¡Oh, {06}{00}! ¡Gracias por venir! Me\nencanta\neste sitio y todo te lo debo a ti.\n{07}1*
 @49:35 Si alguna vez necesitas un {02}{01}amuleto{02}{00},\n¡te\ndaré otro, así que pídelo!
-@49:36 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por\nfavor {05}1&No, gracias
+@49:36 ¿Quieres un {02}{01}amuleto {02}{00}para tu botella?\n{05}{FF}Por favor {05}1&No, gracias
 @49:37 ¡Muy bien! ¡Aquí está!\n¡Vuelve cuando\nquieras!
 @49:38 Vale... ¡Pero pídelo cuando quieras!
 @49:39 Oh, no tienes una {02}{03}botella vacía{02}{00}.\nBueno,\nvuelve cuando la tengas.
@@ -1818,7 +1818,7 @@
 
 # --- Grupo 51: el gramófono ---
 @51:1 Es un gramófono... ¡Y parece\nque\nfunciona!{0F}{0B}\n¿Quieres probarlo?\n{05}{FF}Sí  {05}{FF}No
-@51:2     Pista: {04}{15}{06}{01}{04}{14}    {02}{03}{0C}{00}{02}{00}: Reproducir{0F}{15}Parar\n{02}{03}{0C}{04}{0C}{05}:\n{02}{00}Cambiar pista    {02}{03}{0C}{01}: {02}{00}Salir
+@51:2     Pista: {04}{15}{06}{01}{04}{14}    {02}{03}{0C}{00}{02}{00}: Reproducir{0F}{15}Parar\n{02}{03}{0C}{04}{0C}{05}: {02}{00}Cambiar pista    {02}{03}{0C}{01}: {02}{00}Salir
 
 # --- Grupo 52: gente de la ciudad ---
 @52:1 ¡Que tengas {02}{01}espada {02}{00}y {02}{01}escudo {02}{00}no\nsignifica\nque estés a salvo!\n¡No puedo dejarte\nsalir solo! No hasta\nque conozcas algunas\n{02}{03}técnicas de espada{02}{00}.
@@ -2138,7 +2138,7 @@
 @59:17 ¡Muchas gracias! ¡Recuerda, la {02}{01}leche\nLon\nLon{02}{00} es la mejor de todo Hyrule!
 
 # --- Grupo 60: la panadería ---
-@60:1 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nNuestro delicioso {02}{01}brioche{02}{00}, que\npuede\ntener o no algo especial\ndentro,\nes una ganga que llena y\nsatisface\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No\ncomprar
+@60:1 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nNuestro delicioso {02}{01}brioche{02}{00}, que\npuede\ntener o no algo especial\ndentro,\nes una ganga que llena y\nsatisface\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No comprar
 @60:2 ¡Gracias! ¡Y cómetelo\nmientras esté\ncaliente!{0F}{0B}
 @60:3 ¿Oh? Bueno, ¡vuelve cuando\nquieras!\n¡Nuestro pan siempre está\nfresco!{0F}{0B}
 @60:4 ¡Oh, qué pena! No tienes\nbastante dinero.\n¡Lo siento!
@@ -2148,8 +2148,8 @@
 @60:8 Hrrmm... Hrrmm...\n¡Debo... hacer...\ncosas... deliciosas!
 @60:9 Oh, lleva {02}{01}lo que quieras\ncomprar{02}{00} a la\ncaja.\nEncantado de cobrarte.\n¡Gracias!
 @60:10 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nNuestro especial {02}{01}cruasán{02}{00}, que puede\ntener\no no algo dentro,\nes una ganga\nhojaldrada y mantecosa\npor solo {06}{01}\n{02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No comprar
-@60:11 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nUn {02}{01}trozo {02}{00}de nuestro fantástico\n{02}{01}pastel{02}{00} de frutas,\nque puede tener o no\nalgo dentro,\nes una ganga de\nmerienda\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No\ncomprar
-@60:12 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nEste sabroso {02}{01}trozo de tarta{02}{00}, que\npuede\ntener o no algo especial\ndentro,\nes una ganga jugosa y\ncremosa\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No\ncomprar
+@60:11 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nUn {02}{01}trozo {02}{00}de nuestro fantástico\n{02}{01}pastel{02}{00} de frutas,\nque puede tener o no\nalgo dentro,\nes una ganga de\nmerienda\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No comprar
+@60:12 ¡Bienvenido!{0F}{0B}\n\n¡Has llegado a la única e\ninigualable\npanadería de {02}{02}Wheaton {02}{00}y\n{02}{02}Pita{02}{00}!\nEste sabroso {02}{01}trozo de tarta{02}{00}, que\npuede\ntener o no algo especial\ndentro,\nes una ganga jugosa y\ncremosa\npor solo {06}{01} {02}{03}rupias{02}{00}.\n{05}{FF}Comprar {05}<{03}No comprar
 
 # --- Grupo 61: Simulaciones de Simon ---
 @61:1 ¡Jo, jo! ¡Aquí estamos! ¡Has llegado a\nlas\nfabulosas {02}{02}Simulaciones de\nSimon{02}{00}!\n¿Quieres saber qué ofrecemos?{02}{02}\n{02}{00}\n{05}={03}No, gracias    {05}={02}Sí, por favor
@@ -2272,7 +2272,7 @@
 @66:3 Son 10 rupias por intento, si aún\nquieres\ntirar el dinero en un pasatiempo\ntan\nterrible... Yo, en tu lugar,\nlo\nahorraría...\n  {05}{FF}Probar {05}B{05}Salir
 @66:4 ¡Oh, bien, bien! ¡De verdad es tu día\nde\nsuerte! ¡No tienes suficientes\nrupias!\nTe lo digo, esta tontería de las\napuestas\nno es buena. ¡Estás mejor sin\nella!
 @66:5 Claro. Claro. Estupendo.\n\nApostar no es\nbueno, chaval.\nHas tomado la decisión\ncorrecta.
-@66:8 Ahh... Bueno, ahora el premio\nasciende a {06}{01}\nrupias.\n¡Si sigues jugando, te explotará\nla cartera!\nQuizá sea mejor parar\nahora.\nAl fin y al cabo, nunca sabes\ncuándo\nse acabará tu suerte y te dejará\nsin blanca.\nPero... ¡seguramente quieres\nseguir,\n¿verdad?!\n  {05}{FF}Sí, sigamos  {05}{FF}No,\ngracias
+@66:8 Ahh... Bueno, ahora el premio\nasciende a {06}{01}\nrupias.\n¡Si sigues jugando, te explotará\nla cartera!\nQuizá sea mejor parar\nahora.\nAl fin y al cabo, nunca sabes\ncuándo\nse acabará tu suerte y te dejará\nsin blanca.\nPero... ¡seguramente quieres\nseguir,\n¿verdad?!\n  {05}{FF}Sí, sigamos  {05}{FF}No, gracias
 @66:11 El nivel 1 es más que suficiente\npara\nquitarte el dinero, pero si te\nsientes\nespecialmente autodestructivo,\nahora hasta\ntenemos el nivel 2, maldito\nel día...\n¿Qué nivel quieres probar?\n \n{05}{FF}Nivel 1: Fácil   {05}{FF}Nivel 2: Difícil
 @66:12 Ya veo...\nBueno, no puedo quitártelo de\nla cabeza.\nMuy bien, lo prepararé.\nEntra\npor detrás cuando termine.
 @66:21 Abre el cofre que quieras.\n\nSi ganas,\nduplicaré el importe\nde tu apuesta.
@@ -2283,7 +2283,7 @@
 @66:26 ¡Bien! ¡Me alegro mucho de que\npor fin\nvuelvas a la realidad!\nEspera en la sala\nde delante. Enseguida\nsalgo con tu\npremio.
 @66:27 ¡Ahh, no puedo soportarlo!\n¡Por favor,\npara ahora que aún puedes!\nTu premio es\nde 999 rupias.\n¡Cógelo y no vuelvas a\napostar!
 @66:28 ¡Ves! ¡Ves lo que pasa cuando\napuestas!\n¡Oh, intenté advertirte!\nEntonces... ¿De\nverdad has terminado?
-@66:29 ¿Qué nivel quieres probar?\n  {05}{FF}Nivel 1:\nFácil   {05}{FF}Nivel 2: Difícil
+@66:29 ¿Qué nivel quieres probar?\n  {05}{FF}Nivel 1: Fácil   {05}{FF}Nivel 2: Difícil
 @66:30 Cuando estés listo,\nelige un cofre.
 @66:31 Enhorabuena.\nAquí tienes tu premio de {06}{01}\nrupias.\nPero quiero advertirte que la\nrueda\nde la fortuna siempre gira.\nQuizá\ncreas que has encontrado dinero\nfácil,\npero la vida no siempre es\nasí.\nLo que quiero decir es...\naléjate,\nchaval. Apostar no es bueno.
 @66:32 Lo siento, esta vez no hay\npremio.\n\nExacto. Apostar no es lo que\ncreías,\n¿verdad?\nY no pienses «quizá\ngane la próxima vez».\n¡Despierta, hombre!\n¡Vete antes de\nperder hasta la camisa!
@@ -2392,8 +2392,8 @@
 
 # --- Grupo 70: la escuela de esgrima ---
 @70:1 {03}{00}{D0}¡Soy {02}{02}Hojaveloz{02}{00}, el mejor espadachín\nde\ntodo Hyrule!\nSi te {02}{03}entrenas {02}{00}conmigo, te\ngarantizo que\naumentarás tu habilidad\ndrásticamente.
-@70:2 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
-@70:3 Empezaremos con la más básica\nde todas\nlas técnicas.\nTe enseñaré... ¡el {02}{01}Ataque\nGiratorio{02}{00}!\n{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nMantén pulsado\nel botón de la\nespada...\n{02}{03}¡¡Segundo!!{02}{00}\nAcumula suficiente\npoder...\n{02}{03}¡¡Tercero!!{02}{00}\n¡¡Libeeeera tu\nfuerza destructiva!!\n¡Eso es todo, joven\nespadachín!\n\n¿Lo has entendido?\n  {05}{FF}Sí  \n{05}F{03}No
+@70:2 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
+@70:3 Empezaremos con la más básica\nde todas\nlas técnicas.\nTe enseñaré... ¡el {02}{01}Ataque\nGiratorio{02}{00}!\n{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nMantén pulsado\nel botón de la\nespada...\n{02}{03}¡¡Segundo!!{02}{00}\nAcumula suficiente\npoder...\n{02}{03}¡¡Tercero!!{02}{00}\n¡¡Libeeeera tu\nfuerza destructiva!!\n¡Eso es todo, joven\nespadachín!\n\n¿Lo has entendido?\n  {05}{FF}Sí   {05}F{03}No
 @70:4 ¡Jaja! ¡Muy bien!\nEres un alumno muy\nrápido.\n¡Pero hay que SENTIR la\ntécnica,\nno solo oír hablar de\nella!\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la técnica!\n¡A\nesto lo llamo la {02}{03}técnica de Posesión\nde\nHojaveloz{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:5 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}F`
 @70:6 ¡Sí! ¡Buen trabajo! Aprendes\nrápido.\n¡Ahora te daré este {02}{01}Pergamino del\nTigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasarla con este\n{02}{01}pergamino{02}{00}!\n¡Puedes verlo cuando quieras\nen la\npantalla de Estado de la Misión!
@@ -2406,28 +2406,28 @@
 @70:14 ¡Sí! ¡Buen trabajo! ¡Fantástico,\nincluso!\n¡Ahora te daré este {02}{01}Pergamino\ndel Tigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasarla con este\n{02}{01}pergamino{02}{00}!
 @70:15 ¡Vuelve cuando aprendas\na {02}{03}correr como el\nviento{02}{00}!
 @70:17 {03}{00}{D0}¡Ah! ¡Sí! ¡Tienes las {02}{01}Botas de Pegaso{02}{00}!\n¡Y\nparece que tienes más habilidad!\n¡Sí!\n¡Estoy listo para {02}{03}entrenarte {02}{00}otra vez!
-@70:18 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
-@70:19 Ahora aprenderás una técnica nueva,\nel\n{02}{01}Ataque en Carrera{02}{00}.\n{02}{03}¡¡Primero!!{02}{00}\n¡Equipa\nlas Botas de Pegaso!\n{02}{03}¡¡Segundo!!{02}{00}\n¡Equipa\ntu espada!\n{02}{03}¡¡Tercero!!{02}{00}\n¡Corre como un\nloco!\n¡Eso es todo, joven\nespadachín!\n\n¿Lo has entendido?\n  {05}{FF}Sí  \n{05}F{13}No
+@70:18 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
+@70:19 Ahora aprenderás una técnica nueva,\nel\n{02}{01}Ataque en Carrera{02}{00}.\n{02}{03}¡¡Primero!!{02}{00}\n¡Equipa\nlas Botas de Pegaso!\n{02}{03}¡¡Segundo!!{02}{00}\n¡Equipa\ntu espada!\n{02}{03}¡¡Tercero!!{02}{00}\n¡Corre como un\nloco!\n¡Eso es todo, joven\nespadachín!\n\n¿Lo has entendido?\n  {05}{FF}Sí   {05}F{13}No
 @70:20 ¡Sí! ¡Sí!\n¡Eres mi mejor alumno!\n¡Solo\nequipa la espada y las Botas de\nPegaso en\nel botón que quieras!\nPero hay que sentir\nla técnica,\nno solo oír hablar de\nella.\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\n¡Esta es la {02}{03}técnica de\nPosesión\nde Hojaveloz{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:21 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Fb
 @70:22 ¡Sí! ¡Buen trabajo! ¡Aprendes\ndeprisa!\n¡Ahora te daré este {02}{01}Pergamino\ndel Tigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes aprenderla de nuevo con\neste {02}{01}pergamino{02}{00}!
 @70:23 ¡Vuelve cuando {02}{03}puedas saltar más\nlejos\n{02}{00}que nadie!
 @70:25 {03}{00}{D0}¡Aha! ¡Sí! ¡Tienes la {02}{01}Capa del Roc{02}{00}!\n¡Y\nhas adquirido nueva habilidad!\n¡Sí!\n¡Estoy listo para {02}{03}entrenarte {02}{00}otra vez!
-@70:26 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
+@70:26 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
 @70:27 Ahora te enseñaré una técnica nueva,\nla\n{02}{01}Estocada\nDescendente{02}{00}.\n{02}{03}¡¡Primero!!{02}{00}\n¡¡Equipa la\nCapa del Roc!!\n{02}{03}¡¡Segundo!!{02}{00}\n¡¡Equipa la\nespada!!\n{02}{03}¡¡Tercero!!{02}{00}\n¡¡Salta!!\nEntonces...\n{02}{03}¡¡Cuarto!!{02}{00}\n¡En lo más alto\ndel salto, agita la espada!\nEso es todo,\njoven espadachín.\n\n¿Lo has entendido?\n \n{05}{FF}Sí   {05}F{1B}No
 @70:28 ¡Sí! ¡Lo ves, ¿verdad?!\n\n¡Pero hay que\nsentir la técnica,\nno solo oír hablar de\nella!\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\nPresencia... la {02}{03}técnica de\nPosesión\nde\nHojaveloz{02}{00}.\n¡Urrngh!\n\n¡Po...se...SIÓN!
 @70:29 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Fc
 @70:30 ¡Sí! ¡Buen trabajo! ¡Conoces el\ncamino!\n¡Ahora te daré este {02}{01}Pergamino del\nTigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasarla con este\n{02}{01}pergamino{02}{00}!
 @70:31 ¡Ja! ¡No hay nada más que\npueda\nenseñarte, joven maestro!\n¡Ahora\ndebes entrenarte tú mismo!
 @70:34 {03}{00}{D0}¡No creas lo que te digan los demás!\n¡Soy\nel verdadero maestro espadachín de\nHyrule!\nMe llamo {02}{02}Hojagris{02}{00} y, si te\n{02}{03}entrenas{02}{00}\nconmigo, ¡aprenderás mucho!
-@70:35 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
-@70:36 ¡Aprenderás el asombroso\n{02}{01}Ataque\nRodante{02}{00}!{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nRueda con {0C}{08} y\n{0C}{03}...\n{02}{03}¡¡Segundo!!{02}{00}\nEn cuanto te\nlevantes...\n{02}{03}¡¡Tercero!!{02}{00}\n¡Grita «¡Hiyaa!»\ny agita la espada!\nEso es todo, joven\nespadachín.\n\n¿Lo has entendido?\n  {05}{FF}Sí  \n{05}F$No
+@70:35 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
+@70:36 ¡Aprenderás el asombroso\n{02}{01}Ataque\nRodante{02}{00}!{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nRueda con {0C}{08} y\n{0C}{03}...\n{02}{03}¡¡Segundo!!{02}{00}\nEn cuanto te\nlevantes...\n{02}{03}¡¡Tercero!!{02}{00}\n¡Grita «¡Hiyaa!»\ny agita la espada!\nEso es todo, joven\nespadachín.\n\n¿Lo has entendido?\n  {05}{FF}Sí   {05}F$No
 @70:37 ¡Jojo! ¡Bien respondido!\n¡Tienes mucho\nfuturo!\nPero hay que sentir la\ntécnica,\nno solo oír hablar de\nella.\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\n¡Esta es la {02}{03}técnica de\nPosesión\nde Hojagris{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:38 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Fd
 @70:39 ¡Sí! ¡Buen trabajo! ¡Conoces el\ncamino!\n¡Ahora te daré este {02}{01}Pergamino del\nTigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasarla con este\n{02}{01}pergamino{02}{00}!
 @70:40 Ya no me queda nada que\nenseñarte.\nTu\nentrenamiento debe continuar en\nel reino\nde tu MENTE...\nAl fin y al cabo, ¡el\ncamino de la espada\nexige mucha\ndisciplina! ¡Sí!
 @70:43 {03}{00}{D0}¡Estás ante el verdadero\nmaestro\nespadachín de Hyrule,{02}{02}\nHojasiniestra{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo, te\nconvertirás\nen un verdadero maestro\nespadachín.
-@70:44 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
+@70:44 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
 @70:45 Con esta técnica aprenderás el\nsignificado\ndel poder, el {02}{01}Rayo de\nEspada{02}{00}.{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nCuando tus corazones\nestén llenos...\n{02}{03}¡¡Segundo!!{02}{00}\n¡¡¡Agita tu\npoderosa espada!!!\nEso es... de verdad\ntodo,\njoven espadachín.\n¿Lo has\nentendido?\n  {05}{FF}Sí   {05}F-No
 @70:46 ¡Pero esto es solo el principio!\n¡Ahora\nviene lo de verdad!\nHay que sentir la\ntécnica,\nno solo oír hablar de\nella.\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\n¡Esta es la {02}{03}técnica de\nPosesión\nde Hojasiniestra{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:47 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Fe
@@ -2435,31 +2435,31 @@
 @70:49 ¡Ya no hay nada más que\npueda\nenseñarte!\n¡Desde ahora tu\nentrenamiento\nes todo mental!\n¡El camino\nde la espada es eterno! ¡Sí!
 @70:50 {03}{00}{D0}¡Has encontrado al verdadero\nmaestro\nespadachín de Hyrule,{02}{02}\nHojasiniestra{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo, te\nenseñaré\nhabilidades que nunca\nimaginaste.\n¡Pero la sala está oscura y\nno veo\ntu cara! ¡Así no podemos entrenar!
 @70:52 {03}{00}{D0}¡Has encontrado al verdadero\nmaestro\nespadachín de Hyrule,{02}{02}\nHojaonda{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo, te\nenseñaré\nhabilidades que te harán\nmaestro.
-@70:53 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
-@70:54 Ahora aprenderás una técnica\npeligrosa\npara tiempos desesperados.\n¡El\n{02}{01}Rayo del Peligro{02}{00}!\n\n{02}{03}¡¡Primero!!{02}{00}\nDebe\nquedarte solo un corazón...\n{02}{03}¡¡Segundo!!\n{02}{00}¡Usa tu último resto de\nfuerza para\nagitar la espada!\nEso es todo, joven\nespadachín.\n\n¿Lo has entendido?\n  {05}{FF}Sí  \n{05}F6No
+@70:53 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
+@70:54 Ahora aprenderás una técnica\npeligrosa\npara tiempos desesperados.\n¡El\n{02}{01}Rayo del Peligro{02}{00}!\n\n{02}{03}¡¡Primero!!{02}{00}\nDebe\nquedarte solo un corazón...\n{02}{03}¡¡Segundo!!\n{02}{00}¡Usa tu último resto de\nfuerza para\nagitar la espada!\nEso es todo, joven\nespadachín.\n\n¿Lo has entendido?\n  {05}{FF}Sí   {05}F6No
 @70:55 Así que...\nYa no hay vuelta\natrás...\nPorque hay que sentir la\ntécnica,\nno solo oír hablar de\nella.\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\n¡Esta es la {02}{03}técnica de\nPosesión\nde Hojaonda{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:56 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Ff
 @70:57 ¡Sí! ¡Buen trabajo!\n¡Conoces el\ncamino!\n¡Ahora te daré este {02}{01}Pergamino del\nTigre{02}{00}!\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasarla con este\n{02}{01}pergamino{02}{00}!
 @70:58 ¡Ya no hay nada más que\npueda\nenseñarte!\n¡Desde ahora tu\nentrenamiento\nes todo mental!\n¡El camino\nde la espada siempre\nasciende! ¡Sí!
 @70:59 ¡Has encontrado al verdadero\nmaestro\nespadachín de Hyrule,{02}{02}\nHojaonda{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo, te\nenseñaré\ncosas que nunca has\nvisto.\n¿Hmn?\n\nParece que no estás\nlisto\npara entrenar aquí.\n¡Vuelve cuando\ntengas\n{02}{01}más de 10 corazones{02}{00}!
 @70:61 {03}{00}{D0}Aunque mi cuerpo haya perecido, sigo\nsiendo\nel verdadero maestro espadachín de\nHyrule...\n¡{02}{02}Hojaveloz el Primero, Espíritu\ndel\nEspadachín{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo,\nte enseñaré\nhabilidades de otro mundo.
-@70:62 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
-@70:63 Esta es una técnica que solo yo\ndomino...\nSolo quien empuña la hoja\nsagrada\npuede ejecutar... ¡el {02}{01}Gran Ataque\nGiratorio{02}{00}!{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nHaz un Ataque\nGiratorio...\n{02}{03}¡¡Segundo!!{02}{00}\n¡Pulsa el botón\nrepetidamente!\n¡Repetidamente! ¿Me oyes,\nrepetidamente?\nEso es todo, joven\nespadachín.\n¿Lo has entendido?\n  {05}{FF}Sí  \n{05}F?No
+@70:62 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
+@70:63 Esta es una técnica que solo yo\ndomino...\nSolo quien empuña la hoja\nsagrada\npuede ejecutar... ¡el {02}{01}Gran Ataque\nGiratorio{02}{00}!{02}{01}\n{02}{03}¡¡Primero!!{02}{00}\nHaz un Ataque\nGiratorio...\n{02}{03}¡¡Segundo!!{02}{00}\n¡Pulsa el botón\nrepetidamente!\n¡Repetidamente! ¿Me oyes,\nrepetidamente?\nEso es todo, joven\nespadachín.\n¿Lo has entendido?\n  {05}{FF}Sí   {05}F?No
 @70:64 ¡Jojojo!\n¡Pero no es tan fácil!\nHay que\nsentir la técnica,\nno solo oír hablar de\nella.\n¡Por eso ahora poseeré tu\ncuerpo\npara demostrarte la\ntécnica!\n¡Esta es la {02}{03}técnica de\nPosesión\nEspectral{02}{00}!\n¡Mira\nesto!\n¡Urrngh!\n¡Po...se...SIÓN!
 @70:65 Uf...\n¡Ahora! ¡Debes probarlo {02}{03}tú\nmismo{02}{00}!\n{07}Fg
 @70:66 ¡Sí! ¡Buen trabajo!\n¡Conoces el\ncamino!\n¡Has superado la prueba\nde\n{02}{02}Hojaveloz el Primero {02}{00}con tanta\nfacilidad!\n¡Ahora te daré este {02}{01}Pergamino\ndel Tigre{02}{00}!\n\nSi alguna vez olvidas esta\ntécnica,\n¡puedes repasar este {02}{01}pergamino{02}{00}!
 @70:67 ¡Ya no hay nada más que\npueda\nenseñarte!\n¡Desde ahora tu\nentrenamiento\nes todo mental!\n¡El camino\nempieza con la espada y termina\ncon la\nespada! ¡Sí!
 @70:68 {03}{00}{D0}Aunque mi cuerpo haya perecido, sigo\nsiendo\nel verdadero maestro espadachín de\nHyrule...\n¡{02}{02}Hojaveloz el Primero, Espíritu\ndel\nEspadachín{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo,\nte enseñaré\nhabilidades de otro\nmundo.\n¿Hmn?\n\nParece que aún no estás\nlisto\npara entrenar conmigo.\n¡Vuelve\ncuando tengas\n{02}{01}los 7 Pergaminos del Tigre{02}{00}!
 @70:70 {03}{00}{D0}¡La esgrima es espíritu!\n\n¡Soy el mejor,\no quizá el segundo mejor,\nespadachín de\ntodo Hyrule, {02}{02}Hojacicatriz{02}{00}!\n¡{02}{03}Entrenarte\n{02}{00}conmigo transformará\npara siempre tu\nesgrima!
-@70:71 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
+@70:71 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
 @70:72 ¡Sí!\nEntonces te enseñaré a liberar\nmás\nrápido tu {02}{01}Ataque Giratorio{02}{00},\nque ya\nhas aprendido.\n¡Me tomo muy en serio el\n{02}{03}entrenamiento {02}{00}de\nvisualización, que lo\nsepas!\nAhora, cierra los ojos en\nsilencio...\n\nVisualiza {02}{03}tu espada\nmoviéndose a una\nvelocidad\ninimaginable{02}{00}...\n¡¡¡Wuoooooohhhh!!!{02}{03}\n\n{02}{00}GIIIIIRAAAAAAAANDOOOOO...
 @70:73 Mnuhhh...\n\n¡Ahora puedes ejecutar tu\nAtaque Giratorio\n{02}{03}mucho más rápido{02}{00},\nalumno!{02}{03}\n{02}{00}¡Este es el corazón de la\nespada!\n\nTodo empieza con la\nfe...\n¡Entrégate a la hoja!
 @70:80 {03}{00}{D0}¡El espíritu y la espada son uno!\n\n¡Soy\ncasi el mejor espadachín\nde Hyrule,\n{02}{02}Hojapartida{02}{00}!\nSi te {02}{03}entrenas {02}{00}conmigo,\ndescubrirás\nlos secretos de tu poder\noculto.
-@70:81 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
+@70:81 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
 @70:82 ¡Mnnh!\n\nAhora te enseñaré a llenar\ntu\n{02}{01}Medidor de División{02}{00} más rápido que\nnunca.\n¡Me tomo muy en serio el\n{02}{03}entrenamiento {02}{00}de\nvisualización, que lo\nsepas!\nAhora, cierra los ojos en\nsilencio...\n\nVisualiza {02}{03}tu cuerpo\ndividiéndose aún\nmás rápido que\nnunca{02}{00}...\n¡¡¡Wuoooooohhhh!!!{02}{03}\n\n{02}{00}¡Di--vi--SIÓN!
 @70:83 Mnuhhh...\n\n¡Ahora {02}{03}llenarás tu Medidor\nde\nDivisión mucho más rápido{02}{00},\nalumno!{02}{03}\n{02}{00}¡Esta es la verdad de la\nespada!\n\n¡Y la verdad es casi lo\ncontrario\nde la no verdad!\n¡Entrégate a\nla hoja!
 @70:90 {03}{00}{D0}¡Dominar la espada es dominar\nel\nalma!\n¡Soy como casi el mejor\nespadachín\nde Hyrule,\n{02}{02}Hojagrande{02}{00}!\n¡{02}{03}Entrenarte {02}{00}conmigo cambiará\ntotalmente\ntu habilidad con la espada\npara siempre y eso!
-@70:91 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por\nfavor {05}F_No, gracias
+@70:91 Entonces, ¿quieres {02}{03}entrenar {02}{00}aquí?\n  {05}{FF}Por favor {05}F_No, gracias
 @70:92 ¡Sí!\nMuy bien, te enseñaré a prolongar\nla\nduración del {02}{01}Gran Ataque\nGiratorio{02}{00},\nque ya has aprendido.\n¡Me\ntomo muy en serio el {02}{03}entrenamiento\n{02}{00}de\nvisualización, que lo sepas!\nAhora,\ncierra los ojos en\nsilencio...\n\nVisualiza {02}{03}tu espada\nmoviéndose sin parar\nmás tiempo del\nposible{02}{00}...\n¡¡¡Wuoooooohhhh!!!\n{02}{03}\n{02}{00}GIIIIIRAAAAAAAANDOOOOO...{02}{03}\n{02}{00}GIIIIIRAAAAAAAANDOOOOO...\nGIIIIIRAAAAAAAANDOOOOO...\nGIIIIIRAAAAAAAANDOOOOO...\nGIIIIIRAAAAAAAANDOOOOO...\nGIIIIIRAAAAAAAANDOOOOO...\nGIIIIIRAAAAAAAANDOOOOO...\n¡¡¡GIIIIIRAAAAAAAANDOOOOO!!!
 @70:93 Mnuhhh...\n\n¡Ahora tu Gran Ataque\nGiratorio durará\n{02}{03}más que antes{02}{00},\nalumno!{02}{03}\n{02}{00}¡Esta es la verdad de la\nespada!\n\n¡Cuando dudas de otro, traes\nnubes\nal cielo de la mente!\n¡Entrégate a\nla hoja y eso!
 @70:94 ¡Dominar la espada es dominar\nel\nalma!\n¡Soy como casi el mejor\nespadachín\nde Hyrule,\n{02}{02}Hojagrande{02}{00}!\n¡{02}{03}Entrenarte {02}{00}conmigo cambiará\ntotalmente\ntu habilidad con la espada\npara siempre y eso!\n¿Hmn?\n\nColega...\n¡no creo que estés\nsiquiera listo para\nentrenar aquí!\n¡Vuelve cuando hayas\naprendido la\n{02}{01}técnica suprema{02}{00} de la\nespada!

@@ -44,11 +44,15 @@ git clone https://github.com/TinyCC/tinycc && git -C tinycc checkout e23dabed
 cd minishcap-recomp
 bash scripts/release.sh 0.1.0
 cd out/release/minishcap-recomp-0.1.0-linux-x86_64
-./gba-port /ruta/a/tu/rom.gba
+./gba-port
 ```
 
 El script deja además esa misma carpeta empaquetada en `out/release/minishcap-recomp-0.1.0-linux-x86_64.tar.gz`.
 
-La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. En el equipo donde se juega, el paquete no necesita compilador ni ficheros de desarrollo: el reproductor ya va compilado y el TinyCC que incluye solo compila el código de tu ROM. Si se abre sin terminal (por ejemplo, desde la entrada de menú que crea `install-menu.sh`), pide la ROM con un diálogo de `zenity` o `kdialog`. El paquete nunca lleva la ROM.
+La primera vez traduce y compila el juego desde tu ROM (un par de segundos) y lo guarda en `~/.cache/gba-port`; las partidas van a `saves/`, junto a `games/`. En el equipo donde se juega, el paquete no necesita compilador ni ficheros de desarrollo: el reproductor ya va compilado y el TinyCC que incluye solo compila el código de tu ROM. `gba-port` abre el lanzador: elige tu ROM una vez (o arrástrala a la ventana) y pulsa **Jugar**; el globo cambia entre español e inglés. El botón de elegir archivo usa `zenity` o `kdialog`. Después, desde una terminal, `./gba-port` juega directamente con la última ROM y `./gba-port --launcher` abre la ventana; `install-menu.sh` añade una entrada al menú de aplicaciones.
+
+<p align="center"><img src="docs/img/launcher-es.png" alt="El lanzador" width="60%"></p>
+
+El paquete nunca lleva la ROM.
 
 Consulta [docs/DESARROLLO.md](docs/DESARROLLO.md) para construir desde el código, probar y empaquetar, y [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.

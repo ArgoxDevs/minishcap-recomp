@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Arma out/release/minishcap-recomp-<version>-linux-x86_64.tar.gz: gba-port y gba-recomp del motor (../gba-recomp), su runtime en C,
 # TinyCC (compilado aquí desde ../tinycc) y las cabeceras y la biblioteca de SDL2. El usuario descomprime, ejecuta
-# `./gba-port <su ROM>` y juega; la primera vez traduce y compila el juego (~2 s) y lo guarda en ~/.cache/gba-port.
+# `./gba-port`, elige su ROM y juega; la primera vez traduce y compila el juego (~2 s) y lo guarda en ~/.cache/gba-port.
 # El reproductor va ya compilado y TinyCC solo compila el C de la ROM: no hacen falta paquetes de desarrollo. Si ese reproductor no
 # arranca en el equipo (una glibc más antigua), se compila todo allí y entonces sí hace falta libc6-dev / glibc-devel.
 # No lleva ROMs, partidas, estados ni C generado: si algo así acaba en la carpeta, falla y no crea el paquete.
@@ -55,8 +55,8 @@ cp README.md LICENSE "$stage/"
 cp -r games "$stage/games"
 # el reproductor ya compilado (gcc -O2): en el equipo de la persona TinyCC solo compila el C de su ROM, sin paquetes de desarrollo
 "$stage/gba-port" --build-player --games "$stage/games" >/dev/null || { echo "no se pudo compilar el reproductor"; exit 1; }
-# entrada de menú de aplicaciones (opcional): ./install-menu.sh la crea apuntando a esta carpeta; sin terminal, gba-port usa los diálogos
-# de zenity/kdialog para elegir la ROM la primera vez
+# entrada de menú de aplicaciones (opcional): ./install-menu.sh la crea apuntando a esta carpeta; sin terminal, gba-port abre la ventana
+# del lanzador (el botón de elegir la ROM usa zenity o kdialog; sin ellos se arrastra)
 cat > "$stage/install-menu.sh" <<'SH'
 #!/bin/sh
 # Crea ~/.local/share/applications/minishcap-recomp.desktop apuntando a esta carpeta. Quitarla: rm esa entrada.
@@ -75,7 +75,7 @@ Terminal=false
 Categories=Game;
 EOF
 echo "creada $apps/minishcap-recomp.desktop"
-echo "La primera vez pide la ROM con un diálogo (hace falta zenity o kdialog); gba-port --choose-rom la cambia."
+echo "Abre el lanzador. Para elegir la ROM con un diálogo hace falta zenity o kdialog; si no, se arrastra a la ventana."
 SH
 chmod +x "$stage/install-menu.sh"
 # lo lee el aviso de versión nueva (update.rs del motor): repositorio y versión instalada

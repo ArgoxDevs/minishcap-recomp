@@ -182,5 +182,16 @@ Recorrido con el piloto automático hasta recibir la Espada Blanca. Corregidos 3
 habían quedado partidas entre dos líneas (grupos 5, 7, 29, 31, 41, 49, 51, 60, 66 y 70): el cursor no coincidía con
 las opciones. Solo 5:128 se ha comprobado en pantalla; en los demás se verificó que conservan los códigos de control.
 
-Pendiente, solo estético: el ajuste automático de líneas dejó palabras sueltas al final o al principio de una línea
-(«¡Pero / no / tanto como para que no terminara tu / espada!»). Se leen bien y caben en el cuadro, pero conviene repartirlas mejor.
+### Reparto de líneas (2026-12-24)
+
+`scripts/reflow.py ROM lang/en.dump.txt [--write]` sustituye a `rewrap.ps1` para este trabajo: mide cada letra en la fuente de la ROM
+(el cuadro admite 208 píxeles), reparte cada frase en el menor número de líneas sin dejar palabras sueltas y conserva
+las páginas de dos líneas, los títulos y la página en la que caen las respuestas. Solo toca espacios y saltos: si cambiara algo más, deja el
+mensaje como estaba. Se reajustaron 1916 mensajes (de 14 962 líneas a unas 10 500; el inglés usa 9804).
+
+A mano: diez carteles de caminos (grupo 6), cuyas flechas llevan como parámetro el propio byte de salto y estaban
+descolocados, y seis preguntas que no cabían en una línea y mandaban las respuestas a otra página.
+
+Vistas en pantalla las páginas con respuestas de las 99 preguntas (o su página anterior) y cinco carteles, con el mensaje puesto en boca
+de otro personaje. El resto se ha comprobado por medida, no a la vista. No volver a pasar `rewrap.ps1`: corta por
+caracteres y reintroduce el problema.

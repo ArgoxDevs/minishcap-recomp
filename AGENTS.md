@@ -46,7 +46,7 @@ En Linux: `scripts/check.sh` (o `--no-build` para omitir la construcción desde 
 
 - Usar siempre **Minish** en español, también **Festival Minish** y **Hoja Minish**, por preferencia del dueño. Seguir el glosario de `docs/traduccion.md`.
 - Conservar los códigos de control y sus parámetros, incluidos los que parecen letras o signos. Los acentos, la ñ y los signos de apertura se escriben en UTF-8.
-- La introducción (grupo 15, mensajes 1–6) debe conservar el número de líneas del original. `rewrap.ps1` excluye las pantallas propias de los grupos 1, 3 y 15.
+- La introducción (grupo 15, mensajes 1–6) debe conservar el número de líneas del original. Para repartir las líneas, `scripts/reflow.py` (mide en píxeles y excluye los grupos 0, 1, 3 y 15); `rewrap.ps1` corta por caracteres y deja palabras sueltas: no usarlo.
 - El texto es propio; no copiar traducciones ajenas ni incorporar el volcado en inglés al repositorio.
 
 ## Reglas
